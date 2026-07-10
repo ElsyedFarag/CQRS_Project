@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CQRS.API/CQRS.API.csproj" />
+  <Project Path="CQRS.Application/CQRS.Application.csproj" />
+  <Project Path="CQRS.Domain/CQRS.Domain.csproj" />
+  <Project Path="CQRS.Infrastructure/CQRS.Infrastructure.csproj" />
+  <Project Path="CQRS.Persistence/CQRS.Persistence.csproj" />
+</Solution>
