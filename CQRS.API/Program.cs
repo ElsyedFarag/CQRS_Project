@@ -1,3 +1,5 @@
+using CQRS.API.Middleware;
+using CQRS.Application;
 using CQRS.Application.Common.Interfaces;
 using CQRS.Infrastructure.Services;
 using CQRS.Persistence;
@@ -5,7 +7,6 @@ using CQRS.Persistence.Interceptors;
 using CQRS.Persistence.Repositories;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using CQRS.Application;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -40,6 +41,9 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
+
+app.UseGlobalExceptionHandling();
+
 
 app.UseHttpsRedirection();
 

@@ -6,7 +6,8 @@ using MediatR;
 
 namespace CQRS.Application.Features.Categories.Commands.CreateCategory
 {
-    public class CreateCategoryCommandHandler : IRequestHandler<CreateCategoryCommand, Result<CategoryDto>>
+    public class CreateCategoryCommandHandler
+        : IRequestHandler<CreateCategoryCommand, Result<CategoryDto>>
     {
 
         private readonly IRepository<Category> _repository;
