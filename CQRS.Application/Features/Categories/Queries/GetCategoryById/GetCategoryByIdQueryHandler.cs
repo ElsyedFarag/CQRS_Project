@@ -1,5 +1,5 @@
-﻿using CQRS.Application.Common.Interfaces;
-using CQRS.Application.Features.Categories.DTOs;
+﻿using CQRS.Application.Features.Categories.DTOs;
+using CQRS.Application.Interfaces;
 using CQRS.Domain.Common;
 using CQRS.Domain.Entities;
 using MediatR;

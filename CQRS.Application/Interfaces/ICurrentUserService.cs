@@ -1,4 +1,4 @@
-﻿namespace CQRS.Application.Common.Interfaces
+﻿namespace CQRS.Application.Interfaces
 {
     public interface ICurrentUserService
     {

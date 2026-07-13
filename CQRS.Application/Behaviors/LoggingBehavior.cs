@@ -1,9 +1,9 @@
-﻿using CQRS.Application.Common.Interfaces;
+﻿using CQRS.Application.Interfaces;
 using MediatR;
 using Microsoft.Extensions.Logging;
 using System.Diagnostics;
 
-namespace CQRS.Application.Common.Behaviors
+namespace CQRS.Application.Behaviors
 {
     public class LoggingBehavior<TRequest, TResponse> : IPipelineBehavior<TRequest, TResponse>
         where TRequest : IRequest<TResponse>

@@ -1,6 +1,6 @@
 ﻿using CQRS.Domain.Common;
 
-namespace CQRS.Application.Common.Interfaces
+namespace CQRS.Application.Interfaces
 {
     public interface IRepository<T> where T : BaseEntity
     {

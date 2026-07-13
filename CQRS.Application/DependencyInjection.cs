@@ -1,4 +1,4 @@
-﻿using CQRS.Application.Common.Behaviors;
+﻿using CQRS.Application.Behaviors;
 using FluentValidation;
 using Microsoft.Extensions.DependencyInjection;
 using System.Reflection;

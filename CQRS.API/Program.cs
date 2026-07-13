@@ -1,6 +1,7 @@
 using CQRS.API.Middleware;
 using CQRS.Application;
-using CQRS.Application.Common.Interfaces;
+using CQRS.Application.Interfaces;
+using CQRS.Infrastructure;
 using CQRS.Infrastructure.Services;
 using CQRS.Persistence;
 using CQRS.Persistence.Interceptors;
@@ -29,6 +30,7 @@ builder.Services
 
 builder.Services.AddSwaggerGen();
 builder.Services.AddApplication();
+builder.Services.AddInfrastructure();
 
 builder.Services.AddScoped(typeof(IRepository<>), typeof(GenericRepository<>));
 builder.Services.AddScoped<AuditableEntitySaveChangesInterceptor>();

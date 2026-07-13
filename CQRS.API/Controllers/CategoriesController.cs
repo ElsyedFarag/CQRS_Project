@@ -1,5 +1,6 @@
 ﻿using CQRS.Application.Features.Categories.Commands.CreateCategory;
 using CQRS.Application.Features.Categories.Queries.GetCategoryById;
+using CQRS.Application.Features.Categories.Queries.GetCategoryList;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
@@ -14,6 +15,15 @@ public class CategoriesController : ControllerBase
     public CategoriesController(IMediator mediator)
     {
         _mediator = mediator;
+    }
+
+    [HttpGet]
+    public async Task<IActionResult> GetCategories()
+    {
+        var result = await _mediator.Send(new GetCategoryListQuery());
+        if (!result.IsSuccess)
+            return BadRequest(result.Error);
+        return Ok(result.Value);
     }
 
     [HttpPost]

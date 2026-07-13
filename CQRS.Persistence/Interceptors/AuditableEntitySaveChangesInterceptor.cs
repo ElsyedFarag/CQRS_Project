@@ -1,4 +1,4 @@
-﻿using CQRS.Application.Common.Interfaces;
+﻿using CQRS.Application.Interfaces;
 using CQRS.Domain.Common;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
